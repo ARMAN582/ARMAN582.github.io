@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arman Qureshi (@armanqureshi2800) — Founder, AR Authority & QureshiBaazar</title>
+<meta name="description" content="Arman Qureshi (@armanqureshi2800) is the founder of AR Authority (social media branding & digital marketing) and QureshiBaazar (e-commerce & digital products). MSME-registered, 9.8K+ community.">
+<meta name="keywords" content="Arman Qureshi, armanqureshi2800, AR Authority, QureshiBaazar, digital marketing, e-commerce, digital products, personal branding">
+<meta name="author" content="Arman Qureshi">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Arman Qureshi (@armanqureshi2800) — Founder, AR Authority & QureshiBaazar">
+<meta property="og:description" content="Founder of AR Authority and QureshiBaazar — building in digital marketing, branding, and e-commerce.">
+<meta property="og:url" content="[Insert Website URL]">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Arman Qureshi (@armanqureshi2800)">
+<meta name="twitter:description" content="Founder of AR Authority and QureshiBaazar — digital marketing, branding, and e-commerce.">
+
+<!-- JSON-LD: Person -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Arman Qureshi",
+  "alternateName": "armanqureshi2800",
+  "url": "[Insert Website URL]",
+  "image": "[Insert Profile Photo URL]",
+  "jobTitle": "Founder",
+  "worksFor": [
+    {
+      "@type": "Organization",
+      "name": "AR Authority"
+    },
+    {
+      "@type": "Organization",
+      "name": "QureshiBaazar"
+    }
+  ],
+  "sameAs": [
+    "https://instagram.com/armanqureshi2800",
+    "https://threads.net/@armanqureshi2800",
+    "[Insert LinkedIn URL]",
+    "[Insert YouTube URL]"
+  ]
+}
+</script>
+
+<!-- JSON-LD: AR Authority -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AR Authority",
+  "founder": {
+    "@type": "Person",
+    "name": "Arman Qureshi"
+  },
+  "foundingDate": "2026",
+  "description": "AR Authority provides social media branding, digital marketing, and content scaling solutions for creators and small businesses.",
+  "url": "[Insert Website URL]#ventures",
+  "sameAs": [
+    "https://instagram.com/armanqureshi2800",
+    "https://threads.net/@armanqureshi2800"
+  ]
+}
+</script>
+
+<!-- JSON-LD: QureshiBaazar -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "QureshiBaazar",
+  "founder": {
+    "@type": "Person",
+    "name": "Arman Qureshi"
+  },
+  "description": "QureshiBaazar is an e-commerce and digital products venture offering interactive personal finance tools (SIP calculators, 50-30-20 budget planners, wealth checklists) and digital creator bundles.",
+  "url": "[Insert Website URL]#ventures",
+  "sameAs": [
+    "https://instagram.com/armanqureshi2800",
+    "https://threads.net/@armanqureshi2800"
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --bg-alt: #121218;
+    --card: #15151d;
+    --border: #232330;
+    --text: #e8e8ec;
+    --text-dim: #9a9aa8;
+    --accent: #7c5cff;
+    --accent-2: #00d9c0;
+    --max-width: 960px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10,10,15,0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+  }
+  .logo { font-weight: 700; font-size: 1.1rem; letter-spacing: -0.02em; }
+  .logo span { color: var(--accent); }
+  .nav-links { display: flex; gap: 28px; font-size: 0.9rem; color: var(--text-dim); }
+  .nav-links a:hover { color: var(--text); }
+
+  /* HERO */
+  .hero {
+    padding: 120px 0 90px;
+    text-align: center;
+    position: relative;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(124,92,255,0.18) 0%, rgba(124,92,255,0) 70%);
+    pointer-events: none;
+    z-index: -1;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: var(--accent-2);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 18px;
+  }
+  .hero h1 .gradient {
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero p.sub {
+    font-size: 1.1rem;
+    color: var(--text-dim);
+    max-width: 580px;
+    margin: 0 auto 36px;
+  }
+  .cta-row {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn {
+    padding: 13px 26px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary {
+    background: linear-gradient(90deg, var(--accent), #9b7dff);
+    color: #0a0a0f;
+  }
+  .btn-outline {
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  /* SECTION */
+  section { padding: 80px 0; border-top: 1px solid var(--border); }
+  .section-label {
+    font-size: 0.8rem;
+    color: var(--accent-2);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+  }
+
+  /* ABOUT */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .about-text p { color: var(--text-dim); margin-bottom: 16px; font-size: 1.02rem; }
+  .stat-row {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+  }
+  .stat { min-width: 120px; }
+  .stat .num { font-size: 1.8rem; font-weight: 800; color: var(--text); }
+  .stat .label { font-size: 0.85rem; color: var(--text-dim); }
+
+  /* VENTURES */
+  .venture-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .venture-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .venture-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+  }
+  .venture-card .tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    color: var(--bg);
+    background: var(--accent-2);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    letter-spacing: 0.03em;
+  }
+  .venture-card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+  .venture-card p { color: var(--text-dim); font-size: 0.96rem; margin-bottom: 18px; }
+  .venture-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: var(--text-dim);
+  }
+  .venture-card ul li::before {
+    content: "— ";
+    color: var(--accent);
+  }
+  .venture-card .link-out {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--accent-2);
+  }
+
+  /* SOCIAL */
+  .social-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .social-card {
+    flex: 1;
+    min-width: 220px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .social-card .icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(124,92,255,0.12);
+    color: var(--accent);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .social-card .handle { font-weight: 600; }
+  .social-card .platform { font-size: 0.82rem; color: var(--text-dim); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 40px 0;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+  }
+
+  @media (min-width: 700px) {
+    .about-grid { grid-template-columns: 1.3fr 1fr; align-items: start; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">Arman<span>Q</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#connect">Connect</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <span class="eyebrow">@armanqureshi2800</span>
+    <h1>Arman Qureshi<br><span class="gradient">Building in branding & e-commerce</span></h1>
+    <p class="sub">Founder of AR Authority and QureshiBaazar — helping creators and small businesses scale their digital presence, and building digital products for everyday financial planning.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#ventures">See my ventures</a>
+      <a class="btn btn-outline" href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener">Follow on Instagram</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-text">
+      <div class="section-label">About me</div>
+      <h2>Hi, I'm Arman.</h2>
+      <p>I'm the founder of two ventures: <strong>AR Authority</strong>, a social media branding and digital marketing practice, and <strong>QureshiBaazar</strong>, an e-commerce brand focused on digital products and personal finance tools.</p>
+      <p>My work centers on helping creators and small businesses build a credible digital presence — through content strategy, brand positioning, and tools that make everyday money management simpler. AR Authority was established in 2026, and QureshiBaazar operates as an MSME-registered (Udyam) enterprise.</p>
+      <p>Outside of client work, I build and ship digital products myself — from SIP and budget calculators to creator bundles — under the QureshiBaazar storefront.</p>
+      <div class="stat-row">
+        <div class="stat"><div class="num">9.8K+</div><div class="label">Instagram & Threads community</div></div>
+        <div class="stat"><div class="num">2026</div><div class="label">AR Authority established</div></div>
+        <div class="stat"><div class="num">MSME</div><div class="label">Udyam-registered enterprise</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ventures">
+  <div class="container">
+    <div class="section-label">Ventures & projects</div>
+    <h2>What I'm building</h2>
+    <div class="venture-grid">
+      <div class="venture-card">
+        <span class="tag">Est. 2026</span>
+        <h3>AR Authority</h3>
+        <p>A social media branding and digital marketing practice helping creators and small businesses scale their content and online presence.</p>
+        <ul>
+          <li>Brand positioning & social strategy</li>
+          <li>Content scaling workflows</li>
+          <li>Digital marketing campaigns</li>
+        </ul>
+        <a class="link-out" href="[Insert AR Authority Link]" target="_blank" rel="noopener">View AR Authority →</a>
+      </div>
+      <div class="venture-card">
+        <span class="tag">MSME Registered</span>
+        <h3>QureshiBaazar</h3>
+        <p>An e-commerce venture focused on digital products — including interactive personal finance tools and creator bundles.</p>
+        <ul>
+          <li>SIP & investment calculators</li>
+          <li>50-30-20 budget planners</li>
+          <li>Wealth checklists & digital creator bundles</li>
+        </ul>
+        <a class="link-out" href="[Insert QureshiBaazar Link]" target="_blank" rel="noopener">View QureshiBaazar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="connect">
+  <div class="container">
+    <div class="section-label">Connect</div>
+    <h2>Find me online</h2>
+    <div class="social-row">
+      <a class="social-card" href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener">
+        <div class="icon">IG</div>
+        <div>
+          <div class="handle">@armanqureshi2800</div>
+          <div class="platform">Instagram</div>
+        </div>
+      </a>
+      <a class="social-card" href="https://threads.net/@armanqureshi2800" target="_blank" rel="noopener">
+        <div class="icon">Th</div>
+        <div>
+          <div class="handle">@armanqureshi2800</div>
+          <div class="platform">Threads</div>
+        </div>
+      </a>
+      <a class="social-card" href="[Insert LinkedIn URL]" target="_blank" rel="noopener">
+        <div class="icon">in</div>
+        <div>
+          <div class="handle">Arman Qureshi</div>
+          <div class="platform">LinkedIn</div>
+        </div>
+      </a>
+      <a class="social-card" href="[Insert YouTube URL]" target="_blank" rel="noopener">
+        <div class="icon">YT</div>
+        <div>
+          <div class="handle">Arman Qureshi</div>
+          <div class="platform">YouTube</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 Arman Qureshi — AR Authority & QureshiBaazar. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
