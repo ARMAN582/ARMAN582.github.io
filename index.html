@@ -3,28 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arman Qureshi (@armanqureshi2800) | Trader, Developer & Digital Entrepreneur</title>
-  <meta name="description" content="Official portfolio of Arman Qureshi (@armanqureshi2800) — Financial Market Trader, App & Website Developer, Affiliate Marketer, and Founder of AR Authority & QureshiBaazar." />
-  <meta name="keywords" content="Arman Qureshi, armanqureshi2800, Arman Qureshi 2800, AR Authority, QureshiBaazar, Trader, App Developer, Website Developer, Affiliate Marketing, Social Media Growth" />
+  <title>Arman Qureshi (@armanqureshi2800) | Trader, App & Web Developer, Digital Founder</title>
+  <meta name="description" content="Official digital headquarters of Arman Qureshi (@armanqureshi2800) — Financial Market Trader, App & Website Developer, Social Media Growth Strategist, Affiliate Marketer, and Founder of AR Authority & QureshiBaazar." />
+  <meta name="keywords" content="Arman Qureshi, armanqureshi2800, Arman Qureshi 2800, AR Authority, QureshiBaazar, Financial Trader, App Developer, Website Developer, Affiliate Marketing, Social Media Growth Services" />
   <meta name="author" content="Arman Qureshi" />
   <link rel="canonical" href="https://arman582.github.io/" />
 
-  <!-- Open Graph / Social Media -->
+  <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Arman Qureshi (@armanqureshi2800) — Trader, Developer & Founder" />
-  <meta property="og:description" content="Trader, App & Web Developer, Affiliate Marketer, and Founder of AR Authority & QureshiBaazar." />
+  <meta property="og:description" content="Financial Market Trader, App & Website Developer, Social Media Scaling & Affiliate Marketing. Founder of AR Authority & QureshiBaazar." />
   <meta property="og:url" content="https://arman582.github.io/" />
 
-  <!-- Google Fonts -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
-  <!-- JSON-LD Structured Data for Google & AI Search -->
+  <!-- Enhanced JSON-LD Knowledge Graph Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://arman582.github.io/#website",
+        "url": "https://arman582.github.io/",
+        "name": "Arman Qureshi Official",
+        "publisher": { "@id": "https://arman582.github.io/#person" }
+      },
       {
         "@type": "Person",
         "@id": "https://arman582.github.io/#person",
@@ -33,18 +40,20 @@
         "url": "https://arman582.github.io/",
         "jobTitle": "Financial Market Trader, App & Website Developer, Digital Entrepreneur",
         "knowsAbout": [
-          "Stock Market Trading",
-          "App Development",
-          "Website Development",
+          "Financial Market Trading",
+          "Mobile App Development",
+          "Full-Stack Website Development",
+          "Social Media Growth & Audience Scaling",
           "Affiliate Marketing",
-          "Social Media Growth Services",
-          "Digital Products & E-Commerce"
+          "FinTech Digital Products",
+          "Business Automation"
         ],
         "sameAs": [
           "https://instagram.com/armanqureshi2800",
-          "https://threads.net/@armanqureshi2800"
+          "https://threads.net/@armanqureshi2800",
+          "https://github.com/ARMAN582"
         ],
-        "worksFor": [
+        "owns": [
           { "@id": "https://arman582.github.io/#ar-authority" },
           { "@id": "https://arman582.github.io/#qureshibaazar" }
         ]
@@ -55,14 +64,14 @@
         "name": "AR Authority",
         "foundingDate": "2026",
         "founder": { "@id": "https://arman582.github.io/#person" },
-        "description": "Social media growth agency, brand scaling, and digital marketing solutions."
+        "description": "Social media growth agency, audience scaling, and digital brand authority solutions."
       },
       {
         "@type": "Organization",
         "@id": "https://arman582.github.io/#qureshibaazar",
         "name": "QureshiBaazar",
         "founder": { "@id": "https://arman582.github.io/#person" },
-        "description": "E-commerce storefront, digital financial tools, and creator asset bundles."
+        "description": "Digital product hub, personal finance calculators, creator bundles, and e-commerce storefront."
       }
     ]
   }
@@ -70,16 +79,18 @@
 
   <style>
     :root {
-      --bg-primary: #06080d;
-      --bg-card: rgba(255, 255, 255, 0.03);
-      --bg-card-hover: rgba(255, 255, 255, 0.06);
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-accent: rgba(16, 185, 129, 0.35);
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --accent-green: #10b981;
-      --accent-gold: #f59e0b;
-      --accent-blue: #3b82f6;
+      --bg: #04060a;
+      --surface: rgba(255, 255, 255, 0.028);
+      --surface-strong: rgba(255, 255, 255, 0.055);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(16, 185, 129, 0.4);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --emerald: #10b981;
+      --emerald-bright: #34d399;
+      --gold: #f59e0b;
+      --gold-soft: #fbbf24;
+      --cyan: #06b6d4;
     }
 
     * {
@@ -91,14 +102,75 @@
 
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: var(--bg-primary);
-      color: var(--text-main);
-      line-height: 1.6;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
       overflow-x: hidden;
+    }
+
+    /* Ambient Grid & Glow Background */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-size: 48px 48px;
       background-image: 
-        radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.12), transparent 35%),
-        radial-gradient(circle at 85% 25%, rgba(245, 158, 11, 0.09), transparent 35%),
-        radial-gradient(circle at 50% 80%, rgba(59, 130, 246, 0.08), transparent 40%);
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      mask-image: radial-gradient(ellipse at 50% 20%, black 40%, transparent 80%);
+    }
+
+    .bg-orb-1 {
+      position: fixed;
+      top: -120px;
+      left: 10%;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.16), transparent 65%);
+      filter: blur(40px);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .bg-orb-2 {
+      position: fixed;
+      top: 220px;
+      right: 5%;
+      width: 460px;
+      height: 460px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.11), transparent 65%);
+      filter: blur(40px);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    /* Live Marquee Ticker */
+    .ticker-wrap {
+      background: rgba(16, 185, 129, 0.07);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.2);
+      padding: 0.45rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--emerald-bright);
+      letter-spacing: 0.4px;
+    }
+
+    .ticker-move {
+      display: inline-block;
+      animation: ticker 28s linear infinite;
+    }
+
+    .ticker-move span {
+      margin: 0 1.75rem;
+    }
+
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
     }
 
     /* Navbar */
@@ -106,346 +178,448 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      backdrop-filter: blur(16px);
-      background: rgba(6, 8, 13, 0.75);
-      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(18px);
+      background: rgba(4, 6, 10, 0.78);
+      border-bottom: 1px solid var(--border);
     }
 
-    .nav-container {
-      max-width: 1140px;
+    .nav-inner {
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 1rem 1.5rem;
+      padding: 0.95rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
 
-    .logo {
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      color: var(--text-main);
+    .brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
       text-decoration: none;
       display: flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.5rem;
     }
 
-    .logo span {
-      color: var(--accent-green);
+    .brand-badge {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.68rem;
+      padding: 0.18rem 0.5rem;
+      border-radius: 6px;
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      font-weight: 700;
     }
 
-    .nav-links {
+    .nav-menu {
       display: flex;
-      gap: 1.75rem;
+      align-items: center;
+      gap: 1.8rem;
       list-style: none;
     }
 
-    .nav-links a {
-      color: var(--text-muted);
+    .nav-menu a {
+      color: var(--muted);
       text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
+      font-size: 0.88rem;
+      font-weight: 600;
       transition: color 0.2s;
     }
 
-    .nav-links a:hover {
-      color: var(--text-main);
+    .nav-menu a:hover {
+      color: #fff;
     }
 
-    /* Container */
+    .nav-cta {
+      padding: 0.5rem 1.1rem;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: var(--emerald-bright) !important;
+      transition: all 0.2s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--emerald);
+      color: #022c22 !important;
+    }
+
     .container {
-      max-width: 1140px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 0 1.5rem;
     }
 
-    /* Hero Section */
+    /* Hero */
     .hero {
-      padding: 5.5rem 0 4rem;
+      padding: 5rem 0 3.5rem;
       text-align: center;
     }
 
-    .badge {
+    .verified-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      padding: 0.45rem 1rem;
+      gap: 0.55rem;
+      padding: 0.45rem 1.05rem;
       border-radius: 999px;
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.3);
-      color: #34d399;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
       font-size: 0.82rem;
       font-weight: 600;
-      letter-spacing: 0.4px;
-      margin-bottom: 1.5rem;
+      color: #e2e8f0;
+      margin-bottom: 1.6rem;
     }
 
-    .badge-dot {
+    .pulse-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 10px #10b981;
+      background: var(--emerald);
+      box-shadow: 0 0 12px var(--emerald);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
     }
 
     .hero h1 {
-      font-size: clamp(2.5rem, 6vw, 4.25rem);
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -1.5px;
-      margin-bottom: 1rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.6rem, 6.2vw, 4.6rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -1.8px;
+      margin-bottom: 1.1rem;
     }
 
-    .gradient-text {
-      background: linear-gradient(135deg, #10b981 0%, #34d399 40%, #fbbf24 100%);
+    .hero-gradient {
+      background: linear-gradient(120deg, #34d399 0%, #10b981 35%, #fbbf24 75%, #f59e0b 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
-    .hero-roles {
+    .role-strip {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 0.6rem;
-      margin: 1.25rem auto 1.75rem;
-      max-width: 780px;
+      max-width: 840px;
+      margin: 1.4rem auto 1.8rem;
     }
 
-    .role-pill {
-      padding: 0.4rem 0.9rem;
-      border-radius: 8px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      font-size: 0.85rem;
+    .role-chip {
+      padding: 0.45rem 0.95rem;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
       font-weight: 600;
       color: #e2e8f0;
+      backdrop-filter: blur(8px);
     }
 
-    .hero p {
-      max-width: 660px;
-      margin: 0 auto 2.25rem;
-      color: var(--text-muted);
-      font-size: 1.05rem;
+    .hero-desc {
+      max-width: 680px;
+      margin: 0 auto 2.3rem;
+      color: var(--muted);
+      font-size: 1.06rem;
     }
 
-    .cta-group {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 1rem;
     }
 
-    .btn-primary {
-      padding: 0.85rem 1.75rem;
+    .btn-gold {
+      padding: 0.9rem 1.85rem;
       border-radius: 12px;
       background: linear-gradient(135deg, #10b981, #059669);
       color: #022c22;
-      font-weight: 700;
+      font-weight: 800;
       font-size: 0.95rem;
       text-decoration: none;
+      box-shadow: 0 10px 28px rgba(16, 185, 129, 0.28);
       transition: transform 0.2s, box-shadow 0.2s;
-      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.25);
+      border: none;
+      cursor: pointer;
     }
 
-    .btn-primary:hover {
+    .btn-gold:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 30px rgba(16, 185, 129, 0.35);
+      box-shadow: 0 14px 34px rgba(16, 185, 129, 0.4);
     }
 
-    .btn-secondary {
-      padding: 0.85rem 1.75rem;
+    .btn-glass {
+      padding: 0.9rem 1.85rem;
       border-radius: 12px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-main);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: #fff;
       font-weight: 600;
       font-size: 0.95rem;
       text-decoration: none;
-      transition: background 0.2s, border-color 0.2s;
+      transition: all 0.2s;
     }
 
-    .btn-secondary:hover {
-      background: var(--bg-card-hover);
-      border-color: rgba(255, 255, 255, 0.2);
+    .btn-glass:hover {
+      background: var(--surface-strong);
+      border-color: rgba(255, 255, 255, 0.22);
     }
 
-    /* Stats Bar */
-    .stats-grid {
+    /* Metrics Strip */
+    .metrics {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 1rem;
       margin: 3rem 0 4.5rem;
     }
 
-    .stat-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 16px;
+    .metric-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
       padding: 1.5rem;
       text-align: center;
+      position: relative;
+      overflow: hidden;
     }
 
-    .stat-card h3 {
-      font-size: 1.75rem;
-      font-weight: 800;
-      color: var(--accent-green);
-      margin-bottom: 0.25rem;
+    .metric-box::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 20%;
+      right: 20%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--emerald), transparent);
     }
 
-    .stat-card p {
-      font-size: 0.85rem;
-      color: var(--text-muted);
+    .metric-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.2rem;
+    }
+
+    .metric-num span {
+      color: var(--emerald-bright);
+    }
+
+    .metric-label {
+      font-size: 0.83rem;
+      color: var(--muted);
       font-weight: 500;
     }
 
-    /* Section Headers */
+    /* Section Styling */
     .section {
-      padding: 4rem 0;
+      padding: 4.25rem 0;
     }
 
-    .section-tag {
-      font-size: 0.78rem;
+    .eyebrow {
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
-      color: var(--accent-gold);
+      letter-spacing: 1.8px;
+      color: var(--gold-soft);
       margin-bottom: 0.5rem;
     }
 
-    .section-title {
-      font-size: clamp(1.75rem, 3.5vw, 2.4rem);
-      font-weight: 800;
-      letter-spacing: -0.75px;
-      margin-bottom: 0.75rem;
+    .sec-heading {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.85rem, 3.8vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.8px;
+      margin-bottom: 0.7rem;
     }
 
-    .section-subtitle {
-      color: var(--text-muted);
-      max-width: 620px;
-      margin-bottom: 2.5rem;
+    .sec-sub {
+      color: var(--muted);
+      max-width: 630px;
+      margin-bottom: 2.6rem;
       font-size: 0.98rem;
     }
 
-    /* Services / Expertise Grid */
-    .grid-3 {
+    /* Bento Expertise Grid */
+    .bento-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
       gap: 1.25rem;
     }
 
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 20px;
-      padding: 1.75rem;
-      transition: transform 0.25s, border-color 0.25s, background 0.25s;
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 1.85rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
 
-    .card:hover {
+    .bento-card:hover {
       transform: translateY(-4px);
-      background: var(--bg-card-hover);
-      border-color: var(--border-accent);
+      border-color: var(--border-glow);
     }
 
-    .card-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.25);
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1.25rem;
+    }
+
+    .icon-wrap {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(245, 158, 11, 0.08));
+      border: 1px solid rgba(16, 185, 129, 0.28);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.3rem;
-      margin-bottom: 1.25rem;
+      font-size: 1.4rem;
     }
 
-    .card h3 {
-      font-size: 1.2rem;
+    .status-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.1);
+      color: var(--emerald-bright);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+
+    .bento-card h3 {
+      font-size: 1.22rem;
       font-weight: 700;
       margin-bottom: 0.6rem;
-      color: #fff;
     }
 
-    .card p {
+    .bento-card p {
+      color: var(--muted);
       font-size: 0.92rem;
-      color: var(--text-muted);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.35rem;
     }
 
-    .tag-row {
+    .pill-list {
       display: flex;
       flex-wrap: wrap;
       gap: 0.45rem;
     }
 
-    .mini-tag {
+    .pill-item {
       font-size: 0.75rem;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.05);
+      padding: 0.28rem 0.68rem;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.045);
       color: #cbd5e1;
       font-weight: 500;
     }
 
-    /* Ventures Highlight */
-    .venture-grid {
+    /* Ventures Showcase */
+    .ventures-wrap {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
       gap: 1.5rem;
     }
 
-    .venture-card {
-      background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
-      border: 1px solid var(--border-subtle);
-      border-radius: 22px;
-      padding: 2rem;
+    .venture-box {
+      background: linear-gradient(155deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 2.15rem;
+      position: relative;
     }
 
-    .venture-header {
+    .venture-box.featured {
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .venture-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 1rem;
     }
 
-    .venture-badge {
+    .venture-top h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+    }
+
+    .gold-pill {
       font-size: 0.75rem;
       font-weight: 700;
-      padding: 0.3rem 0.75rem;
+      padding: 0.3rem 0.8rem;
       border-radius: 999px;
       background: rgba(245, 158, 11, 0.15);
-      color: #fbbf24;
-      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: var(--gold-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
     }
 
-    /* Connect Section */
-    .connect-box {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(59, 130, 246, 0.08));
-      border: 1px solid var(--border-accent);
-      border-radius: 24px;
-      padding: 3rem 2rem;
+    /* Interactive Service Selector / Inquiry Box */
+    .inquiry-panel {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.09), rgba(245, 158, 11, 0.06));
+      border: 1px solid var(--border-glow);
+      border-radius: 26px;
+      padding: 2.75rem 2rem;
+      margin: 2rem 0 4rem;
       text-align: center;
-      margin: 3rem 0 4rem;
     }
 
-    .social-links {
+    .service-selector {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 1rem;
-      margin-top: 1.75rem;
+      gap: 0.65rem;
+      margin: 1.75rem auto;
+      max-width: 720px;
     }
 
-    .social-btn {
-      padding: 0.75rem 1.4rem;
+    .sel-btn {
+      padding: 0.55rem 1.05rem;
+      border-radius: 10px;
+      background: rgba(4, 6, 10, 0.7);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .sel-btn.active, .sel-btn:hover {
+      border-color: var(--emerald);
+      background: rgba(16, 185, 129, 0.18);
+      color: #fff;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.9rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-link {
+      padding: 0.8rem 1.5rem;
       border-radius: 12px;
-      background: rgba(6, 8, 13, 0.8);
-      border: 1px solid var(--border-subtle);
+      background: #070a10;
+      border: 1px solid var(--border);
       color: #fff;
       text-decoration: none;
       font-weight: 600;
@@ -453,241 +627,310 @@
       transition: all 0.2s;
     }
 
-    .social-btn:hover {
-      border-color: var(--accent-green);
+    .social-link:hover {
+      border-color: var(--gold-soft);
       transform: translateY(-2px);
     }
 
     footer {
-      border-top: 1px solid var(--border-subtle);
-      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+      padding: 2.2rem 0;
       text-align: center;
-      color: var(--text-muted);
+      color: var(--muted);
       font-size: 0.85rem;
     }
 
-    @media (max-width: 640px) {
-      .nav-links { display: none; }
+    @media (max-width: 700px) {
+      .nav-menu { display: none; }
       .hero { padding: 3.5rem 0 2.5rem; }
     }
   </style>
 </head>
 <body>
+  <div class="bg-grid"></div>
+  <div class="bg-orb-1"></div>
+  <div class="bg-orb-2"></div>
 
+  <!-- Live Marquee -->
+  <div class="ticker-wrap">
+    <div class="ticker-move">
+      <span>📈 FINANCIAL MARKET TRADER (NIFTY & INDEX)</span>
+      <span>•</span>
+      <span>💻 FULL-STACK WEB & MOBILE APP DEVELOPER</span>
+      <span>•</span>
+      <span>🚀 SOCIAL MEDIA GROWTH & AUDIENCE SCALING</span>
+      <span>•</span>
+      <span>🔗 HIGH-CONVERTING AFFILIATE MARKETING</span>
+      <span>•</span>
+      <span>🏛️ UDYAM MSME REGISTERED ENTERPRISE</span>
+      <span>•</span>
+      <span>📈 FINANCIAL MARKET TRADER (NIFTY & INDEX)</span>
+      <span>•</span>
+      <span>💻 FULL-STACK WEB & MOBILE APP DEVELOPER</span>
+      <span>•</span>
+      <span>🚀 SOCIAL MEDIA GROWTH & AUDIENCE SCALING</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
   <header>
-    <div class="nav-container">
-      <a href="#" class="logo">Arman<span>Qureshi</span></a>
-      <ul class="nav-links">
-        <li><a href="#expertise">What I Do</a></li>
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        Arman<span>Qureshi</span>
+        <span class="brand-badge">VERIFIED</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#expertise">Expertise</a></li>
         <li><a href="#ventures">Ventures</a></li>
-        <li><a href="#connect">Connect</a></li>
+        <li><a href="#collaborate" class="nav-cta">Work With Me</a></li>
       </ul>
     </div>
   </header>
 
   <main class="container">
-    <!-- Hero -->
+    <!-- Hero Section -->
     <section class="hero">
-      <div class="badge">
-        <span class="badge-dot"></span>
-        @armanqureshi2800 • Udyam MSME Registered
-      </div>
-      <h1>Arman Qureshi<br><span class="gradient-text">Trader, Developer & Founder</span></h1>
-      
-      <div class="hero-roles">
-        <span class="role-pill">📈 Financial Market Trader</span>
-        <span class="role-pill">💻 App & Website Developer</span>
-        <span class="role-pill">🚀 Social Media Growth</span>
-        <span class="role-pill">🔗 Affiliate Marketer</span>
-        <span class="role-pill">🛒 Digital E-Commerce</span>
+      <div class="verified-pill">
+        <span class="pulse-dot"></span>
+        @armanqureshi2800 • Official Digital Portfolio
       </div>
 
-      <p>
-        Founder of <strong>AR Authority</strong> and <strong>QureshiBaazar</strong>. Combining disciplined financial market trading with custom web/app development, social media scaling, and automated digital ecosystems.
+      <h1>Arman Qureshi<br><span class="hero-gradient">Trader, Developer & Founder</span></h1>
+
+      <div class="role-strip">
+        <span class="role-chip">📈 Market Trader</span>
+        <span class="role-chip">💻 App & Website Developer</span>
+        <span class="role-chip">🚀 Social Media Growth</span>
+        <span class="role-chip">🔗 Affiliate Marketer</span>
+        <span class="role-chip">📊 FinTech Creator</span>
+      </div>
+
+      <p class="hero-desc">
+        Founder of <strong>AR Authority</strong> and <strong>QureshiBaazar</strong>. Architecting scalable web & mobile applications, executing disciplined market trades, scaling social media brands, and building automated affiliate & digital ecosystems.
       </p>
 
-      <div class="cta-group">
-        <a href="#expertise" class="btn-primary">Explore My Work</a>
-        <a href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener" class="btn-secondary">Instagram @armanqureshi2800</a>
+      <div class="hero-actions">
+        <a href="#collaborate" class="btn-gold">Start a Project / Connect</a>
+        <a href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener" class="btn-glass">Instagram @armanqureshi2800 ↗</a>
       </div>
     </section>
 
-    <!-- Key Highlights -->
-    <div class="stats-grid">
-      <div class="stat-card">
-        <h3>9.8K+</h3>
-        <p>Active Social Community</p>
+    <!-- Key Metrics -->
+    <div class="metrics">
+      <div class="metric-box">
+        <div class="metric-num">9.8<span>K+</span></div>
+        <div class="metric-label">Engaged Social Audience</div>
       </div>
-      <div class="stat-card">
-        <h3>2+</h3>
-        <p>Registered Digital Ventures</p>
+      <div class="metric-box">
+        <div class="metric-num">100<span>%</span></div>
+        <div class="metric-label">MSME Udyam Registered</div>
       </div>
-      <div class="stat-card">
-        <h3>MSME</h3>
-        <p>Govt. Udyam Certified (2026)</p>
+      <div class="metric-box">
+        <div class="metric-num">5<span>+</span></div>
+        <div class="metric-label">Core Digital & Trading Verticals</div>
       </div>
-      <div class="stat-card">
-        <h3>360°</h3>
-        <p>Trading, Dev & Growth Ecosystem</p>
+      <div class="metric-box">
+        <div class="metric-num">24<span>/7</span></div>
+        <div class="metric-label">Automated Cloud Systems</div>
       </div>
     </div>
 
-    <!-- Expertise / All Work Section -->
+    <!-- Core Expertise -->
     <section id="expertise" class="section">
-      <div class="section-tag">Core Expertise</div>
-      <h2 class="section-title">Everything I Build & Operate</h2>
-      <p class="section-subtitle">
-        A multi-disciplinary portfolio spanning financial markets, software & web engineering, social media authority, and performance marketing.
+      <div class="eyebrow">360° Capabilities</div>
+      <h2 class="sec-heading">What I Build, Trade & Scale</h2>
+      <p class="sec-sub">
+        Combining financial discipline with modern software engineering and high-growth digital marketing.
       </p>
 
-      <div class="grid-3">
+      <div class="bento-grid">
         <!-- 1. Trader -->
-        <div class="card">
+        <div class="bento-card">
           <div>
-            <div class="card-icon">📈</div>
+            <div class="card-top">
+              <div class="icon-wrap">📈</div>
+              <span class="status-tag">Active Markets</span>
+            </div>
             <h3>Financial Market Trader</h3>
-            <p>Active retail market trader specializing in index price action, risk management, disciplined execution, and personal wealth systems.</p>
+            <p>Disciplined retail trader specializing in Indian indices (Nifty 50), price-action setups, strict risk-to-reward protocols, and long-term wealth compounding.</p>
           </div>
-          <div class="tag-row">
-            <span class="mini-tag">Nifty 50 & Index</span>
-            <span class="mini-tag">Price Action</span>
-            <span class="mini-tag">Risk Protocol</span>
+          <div class="pill-list">
+            <span class="pill-item">Nifty & Index</span>
+            <span class="pill-item">Price Action</span>
+            <span class="pill-item">Risk Management</span>
+            <span class="pill-item">SIP & Wealth</span>
           </div>
         </div>
 
         <!-- 2. App & Website Developer -->
-        <div class="card">
+        <div class="bento-card">
           <div>
-            <div class="card-icon">💻</div>
+            <div class="card-top">
+              <div class="icon-wrap">💻</div>
+              <span class="status-tag">Custom Builds</span>
+            </div>
             <h3>App & Website Developer</h3>
-            <p>Building fast, responsive websites, mobile apps, WordPress storefronts with Razorpay integration, and AI-powered workflow automations.</p>
+            <p>Designing and deploying high-speed portfolio websites, Android/web apps, WordPress e-commerce stores with Razorpay checkout, and AI workflows.</p>
           </div>
-          <div class="tag-row">
-            <span class="mini-tag">Web & App Dev</span>
-            <span class="mini-tag">Payment Gateways</span>
-            <span class="mini-tag">AI Automation</span>
+          <div class="pill-list">
+            <span class="pill-item">Web Development</span>
+            <span class="pill-item">Mobile Apps</span>
+            <span class="pill-item">Razorpay / UPI</span>
+            <span class="pill-item">No-Code & AI</span>
           </div>
         </div>
 
         <!-- 3. Social Media Growth & Followers -->
-        <div class="card">
+        <div class="bento-card">
           <div>
-            <div class="card-icon">🚀</div>
-            <h3>Social Media Growth & Branding</h3>
-            <p>End-to-end Instagram & social media scaling solutions, audience growth, high-retention reel systems, and authority building for creators & brands.</p>
+            <div class="card-top">
+              <div class="icon-wrap">🚀</div>
+              <span class="status-tag">High Demand</span>
+            </div>
+            <h3>Social Media Growth & Scaling</h3>
+            <p>Complete Instagram & social presence acceleration—providing real audience growth solutions, followers & engagement packages, and viral content systems.</p>
           </div>
-          <div class="tag-row">
-            <span class="mini-tag">Audience Growth</span>
-            <span class="mini-tag">Instagram Scaling</span>
-            <span class="mini-tag">Brand Authority</span>
+          <div class="pill-list">
+            <span class="pill-item">Followers & Reach</span>
+            <span class="pill-item">Instagram Growth</span>
+            <span class="pill-item">Brand Authority</span>
+            <span class="pill-item">Viral Reels</span>
           </div>
         </div>
 
         <!-- 4. Affiliate Marketing -->
-        <div class="card">
+        <div class="bento-card">
           <div>
-            <div class="card-icon">🔗</div>
+            <div class="card-top">
+              <div class="icon-wrap">🔗</div>
+              <span class="status-tag">Performance</span>
+            </div>
             <h3>Affiliate Marketing</h3>
-            <p>Strategic performance marketing across major e-commerce ecosystems (Flipkart, Myntra) and high-converting digital SaaS & creator funnels.</p>
+            <p>Building automated traffic funnels and social commerce pipelines partnered with top platforms like Flipkart, Myntra, and high-ticket digital SaaS tools.</p>
           </div>
-          <div class="tag-row">
-            <span class="mini-tag">Flipkart & Myntra</span>
-            <span class="mini-tag">Lead Funnels</span>
-            <span class="mini-tag">Meta Campaigns</span>
+          <div class="pill-list">
+            <span class="pill-item">Flipkart & Myntra</span>
+            <span class="pill-item">Meta Lead Ads</span>
+            <span class="pill-item">Conversion Funnels</span>
           </div>
         </div>
 
         <!-- 5. Digital Products -->
-        <div class="card">
+        <div class="bento-card">
           <div>
-            <div class="card-icon">📊</div>
-            <h3>FinTech Tools & Digital Assets</h3>
-            <p>Creator of interactive offline financial tools including SIP calculators, 50-30-20 budget planners, wealth checklists, and viral creator bundles.</p>
+            <div class="card-top">
+              <div class="icon-wrap">📊</div>
+              <span class="status-tag">FinTech Tools</span>
+            </div>
+            <h3>Digital Products & Calculators</h3>
+            <p>Developing offline interactive financial utilities including SIP wealth calculators, 50-30-20 budget planners, and ready-to-use creator asset bundles.</p>
           </div>
-          <div class="tag-row">
-            <span class="mini-tag">SIP Calculators</span>
-            <span class="mini-tag">Budget Planners</span>
-            <span class="mini-tag">Digital Storefronts</span>
+          <div class="pill-list">
+            <span class="pill-item">SIP Calculator</span>
+            <span class="pill-item">Budget Planner</span>
+            <span class="pill-item">Creator Bundles</span>
           </div>
         </div>
 
-        <!-- 6. Operations & Automation -->
-        <div class="card">
+        <!-- 6. Automation & Ops -->
+        <div class="bento-card">
           <div>
-            <div class="card-icon">⚙️</div>
-            <h3>Business & Cloud Automation</h3>
-            <p>Streamlining multi-channel customer engagement across Instagram, WhatsApp, and Facebook alongside automated financial ledger workflows.</p>
+            <div class="card-top">
+              <div class="icon-wrap">⚙️</div>
+              <span class="status-tag">Cloud Systems</span>
+            </div>
+            <h3>AI & Omnichannel Automation</h3>
+            <p>Connecting Instagram, WhatsApp, and Facebook into unified AI-assisted response workflows alongside automated financial statement & ledger tools.</p>
           </div>
-          <div class="tag-row">
-            <span class="mini-tag">Omnichannel AI</span>
-            <span class="mini-tag">Cloud Pipelines</span>
-            <span class="mini-tag">POS & Ops</span>
+          <div class="pill-list">
+            <span class="pill-item">WhatsApp & IG AI</span>
+            <span class="pill-item">GitHub Pipelines</span>
+            <span class="pill-item">Cashbook Systems</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Ventures Section -->
+    <!-- Ventures -->
     <section id="ventures" class="section">
-      <div class="section-tag">Ventures</div>
-      <h2 class="section-title">Brands & Organizations</h2>
-      <p class="section-subtitle">
-        Registered digital brands managed under MSME enterprise standards.
+      <div class="eyebrow">Official Brands</div>
+      <h2 class="sec-heading">Ventures Founded by Arman Qureshi</h2>
+      <p class="sec-sub">
+        Operating under MSME Udyam registration with dedicated focus on digital growth and commerce.
       </p>
 
-      <div class="venture-grid">
-        <div class="venture-card">
-          <div class="venture-header">
+      <div class="ventures-wrap">
+        <div class="venture-box featured">
+          <div class="venture-top">
             <h3>AR Authority</h3>
-            <span class="venture-badge">Since 2026</span>
+            <span class="gold-pill">Established 2026</span>
           </div>
-          <p style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 1rem;">
-            A dedicated social media branding, audience growth, and digital marketing agency helping creators and businesses build verifiable online authority and scalable social presence.
+          <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem;">
+            A full-spectrum social media growth and digital branding agency. AR Authority empowers creators, influencers, and businesses to boost followers, establish online credibility, and scale brand visibility.
           </p>
-          <div class="tag-row">
-            <span class="mini-tag">Social Media Growth</span>
-            <span class="mini-tag">Digital Branding</span>
-            <span class="mini-tag">Content Systems</span>
+          <div class="pill-list">
+            <span class="pill-item">Social Media Growth</span>
+            <span class="pill-item">Followers & Engagement</span>
+            <span class="pill-item">Personal Branding</span>
           </div>
         </div>
 
-        <div class="venture-card">
-          <div class="venture-header">
+        <div class="venture-box">
+          <div class="venture-top">
             <h3>QureshiBaazar</h3>
-            <span class="venture-badge">E-Commerce & Digital</span>
+            <span class="gold-pill">E-Commerce & Digital</span>
           </div>
-          <p style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 1rem;">
-            Digital product hub and e-commerce storefront offering interactive wealth-planning tools, automated calculators, creator asset bundles, and curated affiliate storefronts.
+          <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem;">
+            An e-commerce and digital product storefront delivering interactive personal finance calculators, budget templates, digital creator kits, and curated affiliate product collections.
           </p>
-          <div class="tag-row">
-            <span class="mini-tag">Digital Products</span>
-            <span class="mini-tag">E-Commerce</span>
-            <span class="mini-tag">Affiliate Ecosystem</span>
+          <div class="pill-list">
+            <span class="pill-item">Digital Storefront</span>
+            <span class="pill-item">FinTech Templates</span>
+            <span class="pill-item">Affiliate Commerce</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Connect Section -->
-    <section id="connect" class="connect-box">
-      <div class="section-tag">Official Profiles</div>
-      <h2 class="section-title">Connect With Arman Qureshi</h2>
-      <p style="color: var(--text-muted); max-width: 540px; margin: 0 auto;">
-        For collaborations, website/app development, social media growth services, or business inquiries, connect through official channels.
+    <!-- Interactive Collaborate Section -->
+    <section id="collaborate" class="inquiry-panel">
+      <div class="eyebrow">Direct Collaboration</div>
+      <h2 class="sec-heading">Select What You Need Help With</h2>
+      <p style="color: var(--muted); max-width: 560px; margin: 0 auto;">
+        Choose a category below and message me directly on Instagram or Threads for fast response and custom packages.
       </p>
-      <div class="social-links">
-        <a href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener" class="social-btn">Instagram (@armanqureshi2800)</a>
-        <a href="https://threads.net/@armanqureshi2800" target="_blank" rel="noopener" class="social-btn">Threads (@armanqureshi2800)</a>
-        <a href="https://github.com/ARMAN582" target="_blank" rel="noopener" class="social-btn">GitHub (ARMAN582)</a>
+
+      <div class="service-selector" id="serviceSelector">
+        <button class="sel-btn active" onclick="selectTopic(this, 'Social Media Growth & Followers')">🚀 Social Media Growth & Followers</button>
+        <button class="sel-btn" onclick="selectTopic(this, 'Website or App Development')">💻 Website / App Development</button>
+        <button class="sel-btn" onclick="selectTopic(this, 'Affiliate & Brand Collaboration')">🔗 Affiliate / Brand Collaboration</button>
+        <button class="sel-btn" onclick="selectTopic(this, 'Trading & FinTech Tools')">📈 Trading & FinTech Tools</button>
+      </div>
+
+      <p id="selectedNotice" style="font-size: 0.88rem; color: var(--emerald-bright); font-weight: 600; margin-bottom: 1.2rem;">
+        Selected Inquiry: Social Media Growth & Followers
+      </p>
+
+      <div class="social-row">
+        <a href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener" class="btn-gold">DM on Instagram (@armanqureshi2800)</a>
+        <a href="https://threads.net/@armanqureshi2800" target="_blank" rel="noopener" class="social-link">Threads (@armanqureshi2800)</a>
+        <a href="https://github.com/ARMAN582" target="_blank" rel="noopener" class="social-link">GitHub (ARMAN582)</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      <p>© 2026 Arman Qureshi (@armanqureshi2800) • AR Authority & QureshiBaazar. All Rights Reserved.</p>
+      <p>© 2026 <strong>Arman Qureshi</strong> (@armanqureshi2800) • Founder of <strong>AR Authority</strong> & <strong>QureshiBaazar</strong>. All Rights Reserved.</p>
     </div>
   </footer>
 
+  <script>
+    function selectTopic(btn, topic) {
+      document.querySelectorAll('.sel-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('selectedNotice').textContent = 'Selected Inquiry: ' + topic;
+    }
+  </script>
 </body>
 </html>
