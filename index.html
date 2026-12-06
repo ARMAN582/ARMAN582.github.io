@@ -4,23 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Arman Qureshi (@armanqureshi2800) | Trader, App & Web Developer, Digital Founder</title>
-  <meta name="description" content="Official digital headquarters of Arman Qureshi (@armanqureshi2800) — Financial Market Trader, App & Website Developer, Social Media Growth Strategist, Affiliate Marketer, and Founder of AR Authority & QureshiBaazar." />
-  <meta name="keywords" content="Arman Qureshi, armanqureshi2800, Arman Qureshi 2800, AR Authority, QureshiBaazar, Financial Trader, App Developer, Website Developer, Affiliate Marketing, Social Media Growth Services" />
+  <meta name="description" content="Official profile of Arman Qureshi (@armanqureshi2800), born 10 February 2006 — Financial Market Trader, App & Website Developer, Affiliate Marketer, and Founder of AR Authority & QureshiBaazar." />
+  <meta name="keywords" content="Arman Qureshi, armanqureshi2800, Arman Qureshi 2800, Arman Qureshi Date of Birth 10 February 2006, AR Authority, QureshiBaazar, Financial Trader, App Developer, Website Developer, Affiliate Marketing" />
   <meta name="author" content="Arman Qureshi" />
   <link rel="canonical" href="https://arman582.github.io/" />
 
   <!-- Open Graph / Social Preview -->
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="profile" />
   <meta property="og:title" content="Arman Qureshi (@armanqureshi2800) — Trader, Developer & Founder" />
-  <meta property="og:description" content="Financial Market Trader, App & Website Developer, Social Media Scaling & Affiliate Marketing. Founder of AR Authority & QureshiBaazar." />
+  <meta property="og:description" content="Born 10 Feb 2006 • Financial Market Trader, App & Website Developer, Social Media Scaling & Affiliate Marketing. Founder of AR Authority & QureshiBaazar." />
   <meta property="og:url" content="https://arman582.github.io/" />
 
-  <!-- Fonts -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
-  <!-- Enhanced JSON-LD Knowledge Graph Schema -->
+  <!-- Enhanced JSON-LD Knowledge Graph + FAQ Schema for Google -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -37,6 +37,8 @@
         "@id": "https://arman582.github.io/#person",
         "name": "Arman Qureshi",
         "alternateName": ["armanqureshi2800", "Arman Qureshi 2800", "Mohd Arman"],
+        "birthDate": "2006-02-10",
+        "nationality": "Indian",
         "url": "https://arman582.github.io/",
         "jobTitle": "Financial Market Trader, App & Website Developer, Digital Entrepreneur",
         "knowsAbout": [
@@ -63,6 +65,7 @@
         "@id": "https://arman582.github.io/#ar-authority",
         "name": "AR Authority",
         "foundingDate": "2026",
+        "telephone": "+91-9026550240",
         "founder": { "@id": "https://arman582.github.io/#person" },
         "description": "Social media growth agency, audience scaling, and digital brand authority solutions."
       },
@@ -70,8 +73,38 @@
         "@type": "Organization",
         "@id": "https://arman582.github.io/#qureshibaazar",
         "name": "QureshiBaazar",
+        "telephone": "+91-9026550240",
         "founder": { "@id": "https://arman582.github.io/#person" },
         "description": "Digital product hub, personal finance calculators, creator bundles, and e-commerce storefront."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is Arman Qureshi (@armanqureshi2800)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Arman Qureshi (@armanqureshi2800), born on 10 February 2006, is an Indian financial market trader, app and website developer, affiliate marketer, and the founder of AR Authority and QureshiBaazar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Arman Qureshi's date of birth?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Arman Qureshi (@armanqureshi2800) was born on 10 February 2006 (10/02/2006)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What businesses does Arman Qureshi operate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Arman Qureshi is the founder of AR Authority (a social media growth and digital branding agency established in 2026) and QureshiBaazar (an e-commerce and digital FinTech product storefront). Official business contact: +91 9026550240."
+            }
+          }
+        ]
       }
     ]
   }
@@ -80,17 +113,16 @@
   <style>
     :root {
       --bg: #04060a;
-      --surface: rgba(255, 255, 255, 0.028);
-      --surface-strong: rgba(255, 255, 255, 0.055);
+      --surface: rgba(255, 255, 255, 0.03);
+      --surface-strong: rgba(255, 255, 255, 0.06);
       --border: rgba(255, 255, 255, 0.08);
-      --border-glow: rgba(16, 185, 129, 0.4);
+      --border-glow: rgba(16, 185, 129, 0.42);
       --text: #f8fafc;
       --muted: #94a3b8;
       --emerald: #10b981;
       --emerald-bright: #34d399;
       --gold: #f59e0b;
       --gold-soft: #fbbf24;
-      --cyan: #06b6d4;
     }
 
     * {
@@ -108,48 +140,48 @@
       overflow-x: hidden;
     }
 
-    /* Ambient Grid & Glow Background */
+    /* Ambient Background */
     .bg-grid {
       position: fixed;
       inset: 0;
       z-index: -2;
       background-size: 48px 48px;
       background-image: 
-        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-      mask-image: radial-gradient(ellipse at 50% 20%, black 40%, transparent 80%);
+        linear-gradient(to right, rgba(255, 255, 255, 0.024) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.024) 1px, transparent 1px);
+      mask-image: radial-gradient(ellipse at 50% 20%, black 45%, transparent 82%);
     }
 
     .bg-orb-1 {
       position: fixed;
       top: -120px;
-      left: 10%;
+      left: 8%;
       width: 520px;
       height: 520px;
       border-radius: 50%;
       background: radial-gradient(circle, rgba(16, 185, 129, 0.16), transparent 65%);
-      filter: blur(40px);
+      filter: blur(45px);
       z-index: -1;
       pointer-events: none;
     }
 
     .bg-orb-2 {
       position: fixed;
-      top: 220px;
+      top: 240px;
       right: 5%;
       width: 460px;
       height: 460px;
       border-radius: 50%;
       background: radial-gradient(circle, rgba(245, 158, 11, 0.11), transparent 65%);
-      filter: blur(40px);
+      filter: blur(45px);
       z-index: -1;
       pointer-events: none;
     }
 
-    /* Live Marquee Ticker */
+    /* Live Ticker */
     .ticker-wrap {
-      background: rgba(16, 185, 129, 0.07);
-      border-bottom: 1px solid rgba(16, 185, 129, 0.2);
+      background: rgba(16, 185, 129, 0.08);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.22);
       padding: 0.45rem 0;
       overflow: hidden;
       white-space: nowrap;
@@ -161,11 +193,11 @@
 
     .ticker-move {
       display: inline-block;
-      animation: ticker 28s linear infinite;
+      animation: ticker 30s linear infinite;
     }
 
     .ticker-move span {
-      margin: 0 1.75rem;
+      margin: 0 1.6rem;
     }
 
     @keyframes ticker {
@@ -179,7 +211,7 @@
       top: 0;
       z-index: 100;
       backdrop-filter: blur(18px);
-      background: rgba(4, 6, 10, 0.78);
+      background: rgba(4, 6, 10, 0.8);
       border-bottom: 1px solid var(--border);
     }
 
@@ -217,7 +249,7 @@
     .nav-menu {
       display: flex;
       align-items: center;
-      gap: 1.8rem;
+      gap: 1.6rem;
       list-style: none;
     }
 
@@ -255,7 +287,7 @@
 
     /* Hero */
     .hero {
-      padding: 5rem 0 3.5rem;
+      padding: 4.8rem 0 3.2rem;
       text-align: center;
     }
 
@@ -270,7 +302,7 @@
       font-size: 0.82rem;
       font-weight: 600;
       color: #e2e8f0;
-      margin-bottom: 1.6rem;
+      margin-bottom: 1.5rem;
     }
 
     .pulse-dot {
@@ -307,8 +339,8 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 0.6rem;
-      max-width: 840px;
-      margin: 1.4rem auto 1.8rem;
+      max-width: 860px;
+      margin: 1.3rem auto 1.7rem;
     }
 
     .role-chip {
@@ -319,14 +351,13 @@
       font-size: 0.84rem;
       font-weight: 600;
       color: #e2e8f0;
-      backdrop-filter: blur(8px);
     }
 
     .hero-desc {
       max-width: 680px;
-      margin: 0 auto 2.3rem;
+      margin: 0 auto 2.2rem;
       color: var(--muted);
-      font-size: 1.06rem;
+      font-size: 1.05rem;
     }
 
     .hero-actions {
@@ -348,6 +379,9 @@
       transition: transform 0.2s, box-shadow 0.2s;
       border: none;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
     }
 
     .btn-gold:hover {
@@ -365,6 +399,9 @@
       font-size: 0.95rem;
       text-decoration: none;
       transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
     }
 
     .btn-glass:hover {
@@ -372,22 +409,21 @@
       border-color: rgba(255, 255, 255, 0.22);
     }
 
-    /* Metrics Strip */
+    /* Metrics */
     .metrics {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 1rem;
-      margin: 3rem 0 4.5rem;
+      margin: 2.8rem 0 4rem;
     }
 
     .metric-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 1.5rem;
+      padding: 1.45rem;
       text-align: center;
       position: relative;
-      overflow: hidden;
     }
 
     .metric-box::after {
@@ -402,7 +438,7 @@
 
     .metric-num {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.9rem;
+      font-size: 1.8rem;
       font-weight: 700;
       color: #fff;
       margin-bottom: 0.2rem;
@@ -420,7 +456,7 @@
 
     /* Section Styling */
     .section {
-      padding: 4.25rem 0;
+      padding: 4rem 0;
     }
 
     .eyebrow {
@@ -434,7 +470,7 @@
 
     .sec-heading {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.85rem, 3.8vw, 2.6rem);
+      font-size: clamp(1.85rem, 3.8vw, 2.55rem);
       font-weight: 700;
       letter-spacing: -0.8px;
       margin-bottom: 0.7rem;
@@ -442,12 +478,12 @@
 
     .sec-sub {
       color: var(--muted);
-      max-width: 630px;
-      margin-bottom: 2.6rem;
+      max-width: 640px;
+      margin-bottom: 2.5rem;
       font-size: 0.98rem;
     }
 
-    /* Bento Expertise Grid */
+    /* Bento Grid */
     .bento-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
@@ -459,8 +495,6 @@
       border: 1px solid var(--border);
       border-radius: 22px;
       padding: 1.85rem;
-      position: relative;
-      overflow: hidden;
       transition: transform 0.25s, border-color 0.25s;
       display: flex;
       flex-direction: column;
@@ -476,7 +510,7 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.2rem;
     }
 
     .icon-wrap {
@@ -502,15 +536,15 @@
     }
 
     .bento-card h3 {
-      font-size: 1.22rem;
+      font-size: 1.2rem;
       font-weight: 700;
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.55rem;
     }
 
     .bento-card p {
       color: var(--muted);
       font-size: 0.92rem;
-      margin-bottom: 1.35rem;
+      margin-bottom: 1.3rem;
     }
 
     .pill-list {
@@ -539,8 +573,7 @@
       background: linear-gradient(155deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
       border: 1px solid var(--border);
       border-radius: 24px;
-      padding: 2.15rem;
-      position: relative;
+      padding: 2.1rem;
     }
 
     .venture-box.featured {
@@ -570,14 +603,96 @@
       border: 1px solid rgba(245, 158, 11, 0.35);
     }
 
-    /* Interactive Service Selector / Inquiry Box */
+    /* Personal Identity, Dreams & Favorites Grid */
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .bio-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 1.85rem;
+    }
+
+    .bio-list {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .bio-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.92rem;
+    }
+
+    .bio-list li:last-child {
+      border-bottom: none;
+    }
+
+    .bio-key {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .bio-val {
+      color: #fff;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .color-swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .swatch-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #10b981, #04060a);
+      border: 1px solid #34d399;
+    }
+
+    .dream-quote {
+      margin-top: 1rem;
+      padding: 1.15rem;
+      border-radius: 14px;
+      background: rgba(16, 185, 129, 0.06);
+      border-left: 3px solid var(--emerald);
+      color: #e2e8f0;
+      font-size: 0.93rem;
+      font-style: italic;
+    }
+
+    /* Business WhatsApp & Inquiry Panel */
     .inquiry-panel {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.09), rgba(245, 158, 11, 0.06));
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(245, 158, 11, 0.06));
       border: 1px solid var(--border-glow);
       border-radius: 26px;
-      padding: 2.75rem 2rem;
+      padding: 2.8rem 2rem;
       margin: 2rem 0 4rem;
       text-align: center;
+    }
+
+    .biz-number-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.5rem 1.1rem;
+      border-radius: 12px;
+      background: rgba(4, 6, 10, 0.85);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--emerald-bright);
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-top: 0.8rem;
     }
 
     .service-selector {
@@ -586,13 +701,13 @@
       justify-content: center;
       gap: 0.65rem;
       margin: 1.75rem auto;
-      max-width: 720px;
+      max-width: 760px;
     }
 
     .sel-btn {
       padding: 0.55rem 1.05rem;
       border-radius: 10px;
-      background: rgba(4, 6, 10, 0.7);
+      background: rgba(4, 6, 10, 0.75);
       border: 1px solid var(--border);
       color: #cbd5e1;
       font-size: 0.85rem;
@@ -603,7 +718,7 @@
 
     .sel-btn.active, .sel-btn:hover {
       border-color: var(--emerald);
-      background: rgba(16, 185, 129, 0.18);
+      background: rgba(16, 185, 129, 0.2);
       color: #fff;
     }
 
@@ -616,7 +731,7 @@
     }
 
     .social-link {
-      padding: 0.8rem 1.5rem;
+      padding: 0.85rem 1.5rem;
       border-radius: 12px;
       background: #070a10;
       border: 1px solid var(--border);
@@ -658,17 +773,17 @@
       <span>•</span>
       <span>💻 FULL-STACK WEB & MOBILE APP DEVELOPER</span>
       <span>•</span>
-      <span>🚀 SOCIAL MEDIA GROWTH & AUDIENCE SCALING</span>
+      <span>🚀 SOCIAL MEDIA GROWTH & FOLLOWERS SCALING</span>
       <span>•</span>
       <span>🔗 HIGH-CONVERTING AFFILIATE MARKETING</span>
       <span>•</span>
-      <span>🏛️ UDYAM MSME REGISTERED ENTERPRISE</span>
+      <span>📞 BUSINESS WHATSAPP: +91 9026550240</span>
       <span>•</span>
       <span>📈 FINANCIAL MARKET TRADER (NIFTY & INDEX)</span>
       <span>•</span>
       <span>💻 FULL-STACK WEB & MOBILE APP DEVELOPER</span>
       <span>•</span>
-      <span>🚀 SOCIAL MEDIA GROWTH & AUDIENCE SCALING</span>
+      <span>🚀 SOCIAL MEDIA GROWTH & FOLLOWERS SCALING</span>
     </div>
   </div>
 
@@ -680,19 +795,20 @@
         <span class="brand-badge">VERIFIED</span>
       </a>
       <ul class="nav-menu">
-        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#expertise">Work</a></li>
         <li><a href="#ventures">Ventures</a></li>
-        <li><a href="#collaborate" class="nav-cta">Work With Me</a></li>
+        <li><a href="#about">About & Dreams</a></li>
+        <li><a href="#collaborate" class="nav-cta">Business WhatsApp</a></li>
       </ul>
     </div>
   </header>
 
   <main class="container">
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
       <div class="verified-pill">
         <span class="pulse-dot"></span>
-        @armanqureshi2800 • Official Digital Portfolio
+        @armanqureshi2800 • Born 10 Feb 2006 • Udyam MSME Registered
       </div>
 
       <h1>Arman Qureshi<br><span class="hero-gradient">Trader, Developer & Founder</span></h1>
@@ -706,45 +822,44 @@
       </div>
 
       <p class="hero-desc">
-        Founder of <strong>AR Authority</strong> and <strong>QureshiBaazar</strong>. Architecting scalable web & mobile applications, executing disciplined market trades, scaling social media brands, and building automated affiliate & digital ecosystems.
+        Founder of <strong>AR Authority</strong> and <strong>QureshiBaazar</strong>. Architecting custom web & mobile apps, executing disciplined market trades, scaling social media presence, and building automated affiliate ecosystems.
       </p>
 
       <div class="hero-actions">
-        <a href="#collaborate" class="btn-gold">Start a Project / Connect</a>
+        <a href="#collaborate" class="btn-gold">💬 WhatsApp Business Inquiry</a>
         <a href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener" class="btn-glass">Instagram @armanqureshi2800 ↗</a>
       </div>
     </section>
 
-    <!-- Key Metrics -->
+    <!-- Key Highlights -->
     <div class="metrics">
       <div class="metric-box">
+        <div class="metric-num">10 Feb <span>2006</span></div>
+        <div class="metric-label">Date of Birth</div>
+      </div>
+      <div class="metric-box">
         <div class="metric-num">9.8<span>K+</span></div>
-        <div class="metric-label">Engaged Social Audience</div>
+        <div class="metric-label">Active Social Community</div>
       </div>
       <div class="metric-box">
-        <div class="metric-num">100<span>%</span></div>
-        <div class="metric-label">MSME Udyam Registered</div>
-      </div>
-      <div class="metric-box">
-        <div class="metric-num">5<span>+</span></div>
-        <div class="metric-label">Core Digital & Trading Verticals</div>
+        <div class="metric-num">MSME</div>
+        <div class="metric-label">Govt. Udyam Registered</div>
       </div>
       <div class="metric-box">
         <div class="metric-num">24<span>/7</span></div>
-        <div class="metric-label">Automated Cloud Systems</div>
+        <div class="metric-label">Business Desk Active</div>
       </div>
     </div>
 
-    <!-- Core Expertise -->
+    <!-- Expertise / All Work -->
     <section id="expertise" class="section">
       <div class="eyebrow">360° Capabilities</div>
       <h2 class="sec-heading">What I Build, Trade & Scale</h2>
       <p class="sec-sub">
-        Combining financial discipline with modern software engineering and high-growth digital marketing.
+        A multi-disciplinary portfolio spanning financial markets, software & app engineering, social media authority, and performance marketing.
       </p>
 
       <div class="bento-grid">
-        <!-- 1. Trader -->
         <div class="bento-card">
           <div>
             <div class="card-top">
@@ -757,12 +872,10 @@
           <div class="pill-list">
             <span class="pill-item">Nifty & Index</span>
             <span class="pill-item">Price Action</span>
-            <span class="pill-item">Risk Management</span>
-            <span class="pill-item">SIP & Wealth</span>
+            <span class="pill-item">Risk Protocol</span>
           </div>
         </div>
 
-        <!-- 2. App & Website Developer -->
         <div class="bento-card">
           <div>
             <div class="card-top">
@@ -770,35 +883,31 @@
               <span class="status-tag">Custom Builds</span>
             </div>
             <h3>App & Website Developer</h3>
-            <p>Designing and deploying high-speed portfolio websites, Android/web apps, WordPress e-commerce stores with Razorpay checkout, and AI workflows.</p>
+            <p>Designing and deploying high-speed portfolio websites, Android/web apps, WordPress stores with Razorpay checkout, and AI-powered workflows.</p>
           </div>
           <div class="pill-list">
             <span class="pill-item">Web Development</span>
             <span class="pill-item">Mobile Apps</span>
             <span class="pill-item">Razorpay / UPI</span>
-            <span class="pill-item">No-Code & AI</span>
           </div>
         </div>
 
-        <!-- 3. Social Media Growth & Followers -->
         <div class="bento-card">
           <div>
             <div class="card-top">
               <div class="icon-wrap">🚀</div>
               <span class="status-tag">High Demand</span>
             </div>
-            <h3>Social Media Growth & Scaling</h3>
-            <p>Complete Instagram & social presence acceleration—providing real audience growth solutions, followers & engagement packages, and viral content systems.</p>
+            <h3>Social Media Growth & Followers</h3>
+            <p>Complete Instagram & social presence acceleration—providing real audience growth solutions, followers & engagement packages, and viral content scaling.</p>
           </div>
           <div class="pill-list">
             <span class="pill-item">Followers & Reach</span>
             <span class="pill-item">Instagram Growth</span>
             <span class="pill-item">Brand Authority</span>
-            <span class="pill-item">Viral Reels</span>
           </div>
         </div>
 
-        <!-- 4. Affiliate Marketing -->
         <div class="bento-card">
           <div>
             <div class="card-top">
@@ -806,7 +915,7 @@
               <span class="status-tag">Performance</span>
             </div>
             <h3>Affiliate Marketing</h3>
-            <p>Building automated traffic funnels and social commerce pipelines partnered with top platforms like Flipkart, Myntra, and high-ticket digital SaaS tools.</p>
+            <p>Building automated traffic funnels and social commerce pipelines partnered with top platforms like Flipkart, Myntra, and high-converting digital SaaS tools.</p>
           </div>
           <div class="pill-list">
             <span class="pill-item">Flipkart & Myntra</span>
@@ -815,7 +924,6 @@
           </div>
         </div>
 
-        <!-- 5. Digital Products -->
         <div class="bento-card">
           <div>
             <div class="card-top">
@@ -832,7 +940,6 @@
           </div>
         </div>
 
-        <!-- 6. Automation & Ops -->
         <div class="bento-card">
           <div>
             <div class="card-top">
@@ -866,7 +973,7 @@
             <span class="gold-pill">Established 2026</span>
           </div>
           <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem;">
-            A full-spectrum social media growth and digital branding agency. AR Authority empowers creators, influencers, and businesses to boost followers, establish online credibility, and scale brand visibility.
+            A full-spectrum social media growth and digital branding agency empowering creators, influencers, and businesses to boost followers, establish online credibility, and scale visibility.
           </p>
           <div class="pill-list">
             <span class="pill-item">Social Media Growth</span>
@@ -881,7 +988,7 @@
             <span class="gold-pill">E-Commerce & Digital</span>
           </div>
           <p style="color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem;">
-            An e-commerce and digital product storefront delivering interactive personal finance calculators, budget templates, digital creator kits, and curated affiliate product collections.
+            An e-commerce and digital product storefront delivering interactive personal finance calculators, budget templates, digital creator kits, and curated affiliate collections.
           </p>
           <div class="pill-list">
             <span class="pill-item">Digital Storefront</span>
@@ -892,13 +999,103 @@
       </div>
     </section>
 
-    <!-- Interactive Collaborate Section -->
-    <section id="collaborate" class="inquiry-panel">
-      <div class="eyebrow">Direct Collaboration</div>
-      <h2 class="sec-heading">Select What You Need Help With</h2>
-      <p style="color: var(--muted); max-width: 560px; margin: 0 auto;">
-        Choose a category below and message me directly on Instagram or Threads for fast response and custom packages.
+    <!-- Personal Profile, Dreams & Favorites -->
+    <section id="about" class="section">
+      <div class="eyebrow">Beyond The Screen</div>
+      <h2 class="sec-heading">Personal Profile, Dreams & Favorites</h2>
+      <p class="sec-sub">
+        Verified public biography details, long-term vision, and personal inspirations.
       </p>
+
+      <div class="about-grid">
+        <!-- Quick Bio Facts -->
+        <div class="bio-card">
+          <div class="card-top" style="margin-bottom: 0.5rem;">
+            <h3>📋 Public Bio & Facts</h3>
+            <span class="status-tag">Verified Info</span>
+          </div>
+          <ul class="bio-list">
+            <li>
+              <span class="bio-key">Full Name</span>
+              <span class="bio-val">Arman Qureshi</span>
+            </li>
+            <li>
+              <span class="bio-key">Official Handle</span>
+              <span class="bio-val">@armanqureshi2800</span>
+            </li>
+            <li>
+              <span class="bio-key">Date of Birth</span>
+              <span class="bio-val">10 February 2006 (10/02/2006)</span>
+            </li>
+            <li>
+              <span class="bio-key">Nationality</span>
+              <span class="bio-val">Indian 🇮🇳</span>
+            </li>
+            <li>
+              <span class="bio-key">Business WhatsApp</span>
+              <span class="bio-val">+91 9026550240 (Work Only)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Favorites & Lifestyle -->
+        <div class="bio-card">
+          <div class="card-top" style="margin-bottom: 0.5rem;">
+            <h3>⭐ Favorites & Inspiration</h3>
+            <span class="status-tag">Lifestyle</span>
+          </div>
+          <ul class="bio-list">
+            <li>
+              <span class="bio-key">Favorite Actor</span>
+              <span class="bio-val">Shah Rukh Khan</span>
+            </li>
+            <li>
+              <span class="bio-key">Favorite Color</span>
+              <span class="bio-val">
+                <span class="color-swatch">
+                  <span class="swatch-dot"></span>
+                  Emerald Green & Royal Black
+                </span>
+              </span>
+            </li>
+            <li>
+              <span class="bio-key">Core Mindset</span>
+              <span class="bio-val">Discipline, Automation & Scale</span>
+            </li>
+            <li>
+              <span class="bio-key">Focus Areas</span>
+              <span class="bio-val">Markets, Code & Digital Brands</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Big Dream & Vision -->
+        <div class="bio-card">
+          <div class="card-top" style="margin-bottom: 0.5rem;">
+            <h3>🎯 My Dream & Vision</h3>
+            <span class="status-tag">2026 & Beyond</span>
+          </div>
+          <p style="color: var(--muted); font-size: 0.92rem;">
+            My biggest dream is to build self-sustaining digital empires from the ground up—combining financial independence through disciplined market trading with scalable tech & social media brands that empower thousands of creators and businesses across India.
+          </p>
+          <div class="dream-quote">
+            "Build systems that work while you sleep, trade with strict discipline, and turn digital ideas into real-world authority."
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business WhatsApp & Direct Collaboration -->
+    <section id="collaborate" class="inquiry-panel">
+      <div class="eyebrow">Official Business Desk</div>
+      <h2 class="sec-heading">Start a Business Inquiry</h2>
+      <p style="color: var(--muted); max-width: 580px; margin: 0 auto;">
+        Select the service you need below and connect directly on our official Business WhatsApp or Instagram.
+      </p>
+
+      <div class="biz-number-badge">
+        📞 Official Business WhatsApp (For Work & Clients Only): +91 9026550240
+      </div>
 
       <div class="service-selector" id="serviceSelector">
         <button class="sel-btn active" onclick="selectTopic(this, 'Social Media Growth & Followers')">🚀 Social Media Growth & Followers</button>
@@ -907,21 +1104,23 @@
         <button class="sel-btn" onclick="selectTopic(this, 'Trading & FinTech Tools')">📈 Trading & FinTech Tools</button>
       </div>
 
-      <p id="selectedNotice" style="font-size: 0.88rem; color: var(--emerald-bright); font-weight: 600; margin-bottom: 1.2rem;">
+      <p id="selectedNotice" style="font-size: 0.88rem; color: var(--emerald-bright); font-weight: 600; margin-bottom: 1.3rem;">
         Selected Inquiry: Social Media Growth & Followers
       </p>
 
       <div class="social-row">
-        <a href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener" class="btn-gold">DM on Instagram (@armanqureshi2800)</a>
+        <a id="waBusinessLink" href="https://wa.me/919026550240?text=Hello%20Arman%2C%20I%20visited%20your%20official%20website%20and%20want%20to%20enquire%20about%20Social%20Media%20Growth%20%26%20Followers." target="_blank" rel="noopener" class="btn-gold">
+          💬 Message on Business WhatsApp
+        </a>
+        <a href="https://instagram.com/armanqureshi2800" target="_blank" rel="noopener" class="social-link">Instagram (@armanqureshi2800)</a>
         <a href="https://threads.net/@armanqureshi2800" target="_blank" rel="noopener" class="social-link">Threads (@armanqureshi2800)</a>
-        <a href="https://github.com/ARMAN582" target="_blank" rel="noopener" class="social-link">GitHub (ARMAN582)</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      <p>© 2026 <strong>Arman Qureshi</strong> (@armanqureshi2800) • Founder of <strong>AR Authority</strong> & <strong>QureshiBaazar</strong>. All Rights Reserved.</p>
+      <p>© 2026 <strong>Arman Qureshi</strong> (@armanqureshi2800) • Born 10/02/2006 • Founder of <strong>AR Authority</strong> & <strong>QureshiBaazar</strong> • Business WhatsApp: +91 9026550240</p>
     </div>
   </footer>
 
@@ -930,6 +1129,9 @@
       document.querySelectorAll('.sel-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       document.getElementById('selectedNotice').textContent = 'Selected Inquiry: ' + topic;
+
+      const msg = encodeURIComponent("Hello Arman, I visited your official website and want to enquire about: " + topic);
+      document.getElementById('waBusinessLink').href = "https://wa.me/919026550240?text=" + msg;
     }
   </script>
 </body>
